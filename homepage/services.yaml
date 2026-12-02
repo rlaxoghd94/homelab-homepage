@@ -22,8 +22,8 @@
 - docs:
     - Paperless:
         icon: "mdi-file-document-multiple-outline-#a6d189"
-        # Direct host: paperless.vm.nic.lan; add href once scheme/port are confirmed.
-        description: "문서 보관 · 준비 중"
+        href: "http://paperless.vm.nic.lan"
+        description: "문서 보관"
 
 - dev:
     - Hermes Dashboard:
